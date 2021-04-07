@@ -1,0 +1,1 @@
+Notes based on: https://www.ciscopress.com/store/ccna-200-301-official-cert-guide-library-9781587147142
